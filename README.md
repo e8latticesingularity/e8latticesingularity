@@ -1,5 +1,6 @@
 # The E8 Lattice Singularity — Geometric Architecture of our Universe
 
+[![Official Website](https://img.shields.io/badge/Website-e8latticesingularity.com-0ea5e9.svg)](https://e8latticesingularity.com/)
 [![Zenodo DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24789023.svg)](https://doi.org/10.5281/zenodo.24789023)
 [![License: E8-PEL](https://img.shields.io/badge/License-E8--PEL-blue.svg)](LICENSE)
 
@@ -7,6 +8,8 @@ Official GitHub research archive of **Dr. Csonka György Zbigniew** covering the
 
 ## Live Web Apps & Publications
 
+- **Official Webpage:**
+  https://e8latticesingularity.com/
 - **Interactive 3D $E_8 \times \text{64-Tetrahedron}$ Visualization (WebGL / Three.js):**
   https://e8latticesingularity.github.io/E8-Lattice-Singularity-The-Geometric-Architecture-of-our-Universe/
 - **Cryptographic File Originality Verifier (SHA-256 / SHA-512 Browser App):**
