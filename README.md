@@ -11,9 +11,9 @@ Official GitHub research archive of **Dr. Csonka György Zbigniew** covering the
   https://e8latticesingularity.github.io/E8-Lattice-Singularity-The-Geometric-Architecture-of-our-Universe/
 - **Cryptographic File Originality Verifier (SHA-256 / SHA-512 Browser App):**
   https://e8latticesingularity.github.io/E8-Lattice-Singularity-The-Geometric-Architecture-of-our-Universe/verify.html
-- **12-Page arXiv-Style Mathematical Proof Preprint (PDF, Theorems 1–8):**
+- **21-Page arXiv-Style Mathematical Proof Preprint (PDF, 16 Formal Theorems across 8 Modules):**
   https://github.com/e8latticesingularity/E8-IVM-7.5-Verification/blob/main/paper/E8_IVM_7_5_ArXiv_Preprint.pdf
-- **Reproducible Symbolic (`SymPy`) & 50-Digit (`mpmath`) Verification Archive:**
+- **Reproducible Symbolic (`SymPy`) & 60-Digit (`mpmath`) Verification Archive (8 Modules, 6 Figures):**
   https://github.com/e8latticesingularity/E8-IVM-7.5-Verification
 - **Official Zenodo Monograph Record:**
   https://doi.org/10.5281/zenodo.24789023 (Concept DOI: `10.5281/zenodo.22111500`)
