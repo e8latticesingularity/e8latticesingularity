@@ -1,7 +1,7 @@
 # The E8 Lattice Singularity — Geometric Architecture of our Universe
 
 [![Official Website](https://img.shields.io/badge/Website-e8latticesingularity.com-0ea5e9.svg)](https://e8latticesingularity.com/)
-[![Zenodo DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24890807.svg)](https://doi.org/10.5281/zenodo.24890807)
+[![Zenodo DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24968959.svg)](https://doi.org/10.5281/zenodo.24968959)
 [![License: E8-PEL](https://img.shields.io/badge/License-E8--PEL-blue.svg)](LICENSE)
 
 Official GitHub research archive of **Dr. Csonka György Zbigniew** covering the 8-dimensional **$E_8$ root lattice**, **$E_8 \to H_4^\parallel \oplus H_4^\perp$** cut-and-project geometry (dual 4D 600-cells), **$E_8 \to F_4$** folding and **$7.5^\circ$ ($\pi/24$) $\mathrm{Spin}(2)$ / Coxeter quantization**, **64-tetrahedron Isotropic Vector Matrix (IVM)** discrete graph Laplacians ($\Delta_{\mathrm{VE}}, \Delta_{64}$), **Golden Pi ($\pi_\phi = 4/\sqrt{\phi}$)** modular $S$-duality, and octonionic **$Cl_{8,0}$ / $\mathrm{Spin}(8)$ triality**.
@@ -19,7 +19,7 @@ Official GitHub research archive of **Dr. Csonka György Zbigniew** covering the
 - **Reproducible Symbolic (`SymPy`) & 65-Digit (`mpmath`) Verification Archive (12 Modules, 10 Figures):**
   https://github.com/e8latticesingularity/E8-IVM-7.5-Verification
 - **Official Zenodo Monograph Record:**
-  https://doi.org/10.5281/zenodo.24890807 (Concept DOI: `10.5281/zenodo.22111500`)
+  https://doi.org/10.5281/zenodo.24968959 (Concept DOI: `10.5281/zenodo.22111500`)
 
 ## Research Topics & Keywords
 
