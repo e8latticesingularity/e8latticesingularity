@@ -1,7 +1,7 @@
 # The E8 Lattice Singularity — Geometric Architecture of our Universe
 
 [![Official Website](https://img.shields.io/badge/Website-e8latticesingularity.com-0ea5e9.svg)](https://e8latticesingularity.com/)
-[![YouTube Channel](https://img.shields.io/badge/YouTube-@E8LatticeSingularity-ff0000.svg?logo=youtube&logoColor=white)](https://www.youtube.com/@E8LatticeSingularity)
+[![YouTube Channel](https://img.shields.io/badge/YouTube-@E8LatticeSingularity-ff0000.svg?logo=youtube&logoColor=white)](https://www.youtube.com/@E8LatticeSingularity/playlists)
 [![Zenodo DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25076467.svg)](https://doi.org/10.5281/zenodo.25076467)
 [![License: E8-PEL](https://img.shields.io/badge/License-E8--PEL-blue.svg)](LICENSE)
 
@@ -12,7 +12,7 @@ Official GitHub research archive of **Dr. Csonka György Zbigniew** covering the
 - **Official Webpage:**
   https://e8latticesingularity.com/
 - **YouTube Channel:**
-  https://www.youtube.com/@E8LatticeSingularity
+  https://www.youtube.com/@E8LatticeSingularity/playlists
 - **Unified Monograph (`v20`):**
   https://github.com/e8latticesingularity/E8-Lattice-Singularity-The-Geometric-Architecture-of-our-Universe/blob/main/E8_Lattice_Singularity_Neon_xhigh_Corrected_v20.md
 - **Version 21 Addendum (Poincaré Conjecture, $E_8$ Obstruction & 4D Smoothness):**
