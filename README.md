@@ -12,6 +12,8 @@ Official GitHub research archive of **Dr. Csonka György Zbigniew** covering the
   https://e8latticesingularity.com/
 - **Unified Monograph (`v20`):**
   https://github.com/e8latticesingularity/E8-Lattice-Singularity-The-Geometric-Architecture-of-our-Universe/blob/main/E8_Lattice_Singularity_Neon_xhigh_Corrected_v20.md
+- **Version 21 Addendum (Poincaré Conjecture, $E_8$ Obstruction & 4D Smoothness):**
+  https://github.com/e8latticesingularity/E8-Lattice-Singularity-The-Geometric-Architecture-of-our-Universe/blob/main/the_e8_lattice_singularity_v21_poincare_conjecture_and_e8_obstruction.md
 - **Interactive 3D $E_8 \times \text{64-Tetrahedron}$ Visualization (WebGL / Three.js):**
   https://e8latticesingularity.github.io/E8-Lattice-Singularity-The-Geometric-Architecture-of-our-Universe/
 - **Cryptographic File Originality Verifier (SHA-256 / SHA-512 Browser App):**
