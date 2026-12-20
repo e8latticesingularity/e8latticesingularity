@@ -1,6 +1,7 @@
 # The E8 Lattice Singularity — Geometric Architecture of our Universe
 
 [![Official Website](https://img.shields.io/badge/Website-e8latticesingularity.com-0ea5e9.svg)](https://e8latticesingularity.com/)
+[![Lean 4 Kernel Verified](https://img.shields.io/badge/Lean_4_+_Mathlib4-1%2C314_Theorems_Verified-7c3aed.svg)](https://github.com/e8latticesingularity/E8-IVM-7.5-Verification/tree/main/lean)
 [![YouTube Channel](https://img.shields.io/badge/YouTube-@E8LatticeSingularity-ff0000.svg?logo=youtube&logoColor=white)](https://www.youtube.com/@E8LatticeSingularity/playlists)
 [![Zenodo DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25395256.svg)](https://doi.org/10.5281/zenodo.25395256)
 [![License: E8-PEL](https://img.shields.io/badge/License-E8--PEL-blue.svg)](LICENSE)
@@ -25,6 +26,8 @@ Official GitHub research archive of **Dr. Csonka György Zbigniew** covering the
   https://github.com/e8latticesingularity/E8-IVM-7.5-Verification/blob/main/paper/E8%20IVM%207.5%20ArXiv%20Manuscript%20v20%20Synced.pdf
 - **Experimental Verification Blueprint ($376.6\ \mu\text{eV}$ Phason Axion at $91.05\text{ GHz}$ MADMAX & $19.603\text{ TeV}$ $E_\perp$ Relic at CTAO):**
   https://github.com/e8latticesingularity/E8-IVM-7.5-Verification/blob/main/blueprints/Experimental%20Verification%20Blueprint%20The%20376.6%20ueV%20E8%20Phason%20Axion%20at%2091.05%20GHz.pdf
+- **Lean 4 + Mathlib4 Formal Kernel Verification Suite (1,314 Machine-Verified Theorems across 22 Modules, Zero `sorry` / Custom Axioms):**
+  https://github.com/e8latticesingularity/E8-IVM-7.5-Verification/tree/main/lean
 - **Reproducible Symbolic (`SymPy`) & 65-Digit (`mpmath`) Verification Archive (12 Modules, 10 Figures):**
   https://github.com/e8latticesingularity/E8-IVM-7.5-Verification
 - **Official Zenodo Monograph & v21 Record:**
@@ -32,4 +35,4 @@ Official GitHub research archive of **Dr. Csonka György Zbigniew** covering the
 
 ## Research Topics & Keywords
 
-`E8 lattice` · `E8 lattice singularity` · `64-tetrahedron` · `isotropic vector matrix (IVM)` · `vector equilibrium` · `cuboctahedron` · `H4 600-cell` · `F4 root system` · `cut-and-project quasicrystal` · `7.5 degree phason flip` · `Coxeter plane` · `discrete graph Laplacian` · `isospectrality` · `Ramanujan Dedekind eta` · `modular S-duality` · `Golden Pi` · `Clifford algebra Cl(8,0)` · `octonions` · `Fano plane PG(2,2)` · `Spin(8) triality` · `BRST cohomology` · `phason axion` · `E8 Public Ethical License (E8-PEL)`
+`E8 lattice` · `E8 lattice singularity` · `64-tetrahedron` · `isotropic vector matrix (IVM)` · `vector equilibrium` · `cuboctahedron` · `H4 600-cell` · `F4 root system` · `cut-and-project quasicrystal` · `7.5 degree phason flip` · `Coxeter plane` · `discrete graph Laplacian` · `isospectrality` · `Ramanujan Dedekind eta` · `modular S-duality` · `Golden Pi` · `Clifford algebra Cl(8,0)` · `octonions` · `Fano plane PG(2,2)` · `Spin(8) triality` · `BRST cohomology` · `phason axion` · `E8 Public Ethical License (E8-PEL)` · `Lean 4` · `Mathlib4` · `formal verification`
