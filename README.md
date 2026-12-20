@@ -3,7 +3,7 @@
 [![Official Website](https://img.shields.io/badge/Website-e8latticesingularity.com-0ea5e9.svg)](https://e8latticesingularity.com/)
 [![Lean 4 Kernel Verified](https://img.shields.io/badge/Lean_4_+_Mathlib4-1%2C314_Theorems_Verified-7c3aed.svg)](https://github.com/e8latticesingularity/E8-IVM-7.5-Verification/tree/main/lean)
 [![YouTube Channel](https://img.shields.io/badge/YouTube-@E8LatticeSingularity-ff0000.svg?logo=youtube&logoColor=white)](https://www.youtube.com/@E8LatticeSingularity/playlists)
-[![Zenodo DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25395256.svg)](https://doi.org/10.5281/zenodo.25395256)
+[![Zenodo DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25451170.svg)](https://doi.org/10.5281/zenodo.25451170)
 [![License: E8-PEL](https://img.shields.io/badge/License-E8--PEL-blue.svg)](LICENSE)
 
 Official GitHub research archive of **Dr. Csonka György Zbigniew** covering the 8-dimensional **$E_8$ root lattice**, **$E_8 \to H_4^\parallel \oplus H_4^\perp$** cut-and-project geometry (dual 4D 600-cells), **$E_8 \to F_4$** folding and **$7.5^\circ$ ($\pi/24$) $\mathrm{Spin}(2)$ / Coxeter quantization**, **64-tetrahedron Isotropic Vector Matrix (IVM)** discrete graph Laplacians ($\Delta_{\mathrm{VE}}, \Delta_{64}$), **Golden Pi ($\pi_\phi = 4/\sqrt{\phi}$)** modular $S$-duality, octonionic **$Cl_{8,0}$ / $\mathrm{Spin}(8)$ triality**, and two-component cold dark sector signatures ($376.6\ \mu\text{eV}$ phason axion at $91.05\text{ GHz}$ & $19.603\text{ TeV}$ $E_\perp$ relic).
@@ -30,8 +30,8 @@ Official GitHub research archive of **Dr. Csonka György Zbigniew** covering the
   https://github.com/e8latticesingularity/E8-IVM-7.5-Verification/tree/main/lean
 - **Reproducible Symbolic (`SymPy`) & 65-Digit (`mpmath`) Verification Archive (12 Modules, 10 Figures):**
   https://github.com/e8latticesingularity/E8-IVM-7.5-Verification
-- **Official Zenodo Monograph & v21 Record:**
-  https://doi.org/10.5281/zenodo.25395256 (Concept DOI: `10.5281/zenodo.22111500`)
+- **Official Zenodo Monograph & v22 Record:**
+  https://doi.org/10.5281/zenodo.25451170 (Concept DOI: `10.5281/zenodo.22111500`)
 
 ## Research Topics & Keywords
 
