@@ -1,9 +1,9 @@
 # The E8 Lattice Singularity — Geometric Architecture of our Universe
 
 [![Official Website](https://img.shields.io/badge/Website-e8latticesingularity.com-0ea5e9.svg)](https://e8latticesingularity.com/)
-[![Lean 4 Kernel Verified](https://img.shields.io/badge/Lean_4_+_Mathlib4-1%2C314_Theorems_Verified-7c3aed.svg)](https://github.com/e8latticesingularity/E8-IVM-7.5-Verification/tree/main/lean)
+[![Lean 4 Kernel Verified](https://img.shields.io/badge/Lean_4_+_Mathlib4-1%2C314_+_203_Theorems_Verified-7c3aed.svg)](https://github.com/e8latticesingularity/E8-IVM-7.5-Verification/tree/main/lean)
 [![YouTube Channel](https://img.shields.io/badge/YouTube-@E8LatticeSingularity-ff0000.svg?logo=youtube&logoColor=white)](https://www.youtube.com/@E8LatticeSingularity/playlists)
-[![Zenodo DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25558624.svg)](https://doi.org/10.5281/zenodo.25558624)
+[![Zenodo DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25618138.svg)](https://doi.org/10.5281/zenodo.25618138)
 [![License: E8-PEL](https://img.shields.io/badge/License-E8--PEL-blue.svg)](LICENSE)
 
 Official GitHub research archive of **Dr. Csonka György Zbigniew** covering the 8-dimensional **$E_8$ root lattice**, **$E_8 \to H_4^\parallel \oplus H_4^\perp$** cut-and-project geometry (dual 4D 600-cells), **$E_8 \to F_4$** folding and **$7.5^\circ$ ($\pi/24$) $\mathrm{Spin}(2)$ / Coxeter quantization**, **64-tetrahedron Isotropic Vector Matrix (IVM)** discrete graph Laplacians ($\Delta_{\mathrm{VE}}, \Delta_{64}$), **Golden Pi ($\pi_\phi = 4/\sqrt{\phi}$)** modular $S$-duality, octonionic **$Cl_{8,0}$ / $\mathrm{Spin}(8)$ triality**, and two-component cold dark sector signatures ($376.6\ \mu\text{eV}$ phason axion at $91.05\text{ GHz}$ & $19.603\text{ TeV}$ $E_\perp$ relic).
@@ -14,11 +14,17 @@ Official GitHub research archive of **Dr. Csonka György Zbigniew** covering the
   https://e8latticesingularity.com/
 - **YouTube Channel:**
   https://www.youtube.com/@E8LatticeSingularity/playlists
-- **Audited 248-State $E_8$ Particle Mass Ledger (`v24`, 11-Page PDG 2026 / NuFIT 6.0 Reference & Standalone 55-Theorem Core Lean 4 Module):**
-  https://e8latticesingularity.com/e8_248_particle_mass_ledger.pdf | [On-Site Lean 4 Proofs (`E8ParticleSpectrum.lean`)](https://e8latticesingularity.com/lean/particle-spectrum.html) | [GitHub PDF](https://github.com/e8latticesingularity/E8-IVM-7.5-Verification/blob/main/paper/e8_248_particle_mass_ledger.pdf) | [Markdown Source](https://github.com/e8latticesingularity/E8-IVM-7.5-Verification/blob/main/paper/e8_248_particle_mass_ledger.md)
+- **Master Executive Guide & 12-Test Falsification Scorecard (`v26`, Recommended Entry Point):**
+  https://e8latticesingularity.com/e8_master_executive_guide_and_falsification_scorecard.pdf | [On-Site Lean 4 Proofs (`E8MasterScorecard.lean`, 18 thms)](https://e8latticesingularity.com/lean/master-scorecard.html) | [GitHub PDF](https://github.com/e8latticesingularity/E8-IVM-7.5-Verification/blob/main/paper/e8_master_executive_guide_and_falsification_scorecard.pdf)
+- **Pillar 2 — Particle Physics (`v24`/`v25`/`v26`: 248-State Mass Ledger, Individual 248-State Catalog & v2.0 Finite Modular Forms):**
+  https://e8latticesingularity.com/e8_248_particle_mass_ledger.pdf | [248-State Catalog PDF](https://e8latticesingularity.com/Complete%20248-State%20Individual%20E8%20Particle%20Mass%20Catalog%20v3final.pdf) | [Modular Forms v2.0 PDF](https://e8latticesingularity.com/e8_pillar2_v2_modular_forms.pdf) | [Lean 4: `E8ParticleSpectrum` (55 thms)](https://e8latticesingularity.com/lean/particle-spectrum.html) · [`E8ModularForms` (18 thms)](https://e8latticesingularity.com/lean/modular-forms.html)
+- **Pillars 3–6 — Astrophysics v20, Benchtop Testbeds/E8-PEL, Discrete Millennium Models & 280-Element Extended Periodic Table (`v26`):**
+  [Pillar 3 Astrophysics PDF](https://e8latticesingularity.com/e8_astrophysics_cosmology_ledger.pdf) ([Lean 20 thms](https://e8latticesingularity.com/lean/astrophysics.html)) | [Pillar 4 Testbeds/E8-PEL PDF](https://e8latticesingularity.com/e8_pillar4_engineering_biophysics_testbeds.pdf) ([Lean 14 thms](https://e8latticesingularity.com/lean/engineering.html)) | [Pillar 5 Discrete Math PDF](https://e8latticesingularity.com/e8_pillar5_discrete_millennium_models.pdf) ([Lean 16 thms](https://e8latticesingularity.com/lean/millennium-discrete.html)) | [Pillar 6 280-Element Table PDF](https://e8latticesingularity.com/e8_pillar6_280_periodic_table.pdf) ([Lean 28 thms](https://e8latticesingularity.com/lean/periodic-table-280.html))
+- **Quantum Regge Gravity & $\Lambda_{\text{eff}}$ Supplements I & II (`v26`, Unimodular $D_4$/$E_8$ Continuum Synthesis & Non-Perturbative Path Integral):**
+  [Continuum QG Synthesis PDF](https://e8latticesingularity.com/e8_quantum_gravity_continuum_synthesis.pdf) ([Lean 19 thms](https://e8latticesingularity.com/lean/quantum-gravity.html)) | [Non-Perturbative QG & $\Lambda_{\text{eff}}$ PDF](https://e8latticesingularity.com/e8_nonperturbative_qg_and_lambda_derivation.pdf) ([Lean 15 thms](https://e8latticesingularity.com/lean/nonperturbative-qg.html))
 - **Consolidated Formal Monograph (`v23`, 51-Page 1:1 Lean-Aligned PDF & Markdown Source):**
   https://e8latticesingularity.com/e8math.pdf | [GitHub PDF](https://github.com/e8latticesingularity/E8-IVM-7.5-Verification/blob/main/paper/e8math.pdf) | [Markdown Source (`e8math.md`)](https://github.com/e8latticesingularity/E8-IVM-7.5-Verification/blob/main/paper/e8math.md)
-- **On-Site Lean 4 (`v4.37.1`) + Mathlib4 Interactive Proof Reader (1,314 Theorems):**
+- **On-Site Lean 4 (`v4.37.1`) + Mathlib4 Interactive Proof Reader (1,314 Mathlib4 + 203 Pure-Core Theorems):**
   https://e8latticesingularity.com/lean/
 - **Unified Monograph (`v20`):**
   https://github.com/e8latticesingularity/E8-Lattice-Singularity-The-Geometric-Architecture-of-our-Universe/blob/main/E8_Lattice_Singularity_Neon_xhigh_Corrected_v20.md
@@ -32,12 +38,12 @@ Official GitHub research archive of **Dr. Csonka György Zbigniew** covering the
   https://github.com/e8latticesingularity/E8-IVM-7.5-Verification/blob/main/paper/E8%20IVM%207.5%20ArXiv%20Manuscript%20v20%20Synced.pdf
 - **Experimental Verification Blueprint ($376.6\ \mu\text{eV}$ Phason Axion at $91.05\text{ GHz}$ MADMAX & $19.603\text{ TeV}$ $E_\perp$ Relic at CTAO):**
   https://github.com/e8latticesingularity/E8-IVM-7.5-Verification/blob/main/blueprints/Experimental%20Verification%20Blueprint%20The%20376.6%20ueV%20E8%20Phason%20Axion%20at%2091.05%20GHz.pdf
-- **Lean 4 + Mathlib4 Formal Kernel Verification Suite (1,314 Machine-Verified Theorems across 22 Modules, Zero `sorry` / Custom Axioms):**
+- **Lean 4 + Mathlib4 Formal Kernel Verification Suite (1,314 Mathlib4 + 203 Pure-Core Theorems, Zero `sorry` / Custom Axioms):**
   https://github.com/e8latticesingularity/E8-IVM-7.5-Verification/tree/main/lean
 - **Reproducible Symbolic (`SymPy`) & 65-Digit (`mpmath`) Verification Archive (12 Modules, 10 Figures):**
   https://github.com/e8latticesingularity/E8-IVM-7.5-Verification
-- **Official Zenodo Monograph & v24 Record:**
-  https://doi.org/10.5281/zenodo.25558624 (Concept DOI: `10.5281/zenodo.22111500`)
+- **Official Zenodo Monograph & v26 Record (80 Files):**
+  https://doi.org/10.5281/zenodo.25618138 (Concept DOI: `10.5281/zenodo.22111500`)
 
 ## Research Topics & Keywords
 
